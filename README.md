@@ -17,7 +17,7 @@ I also founded and lead [dotOS](https://www.droidontime.com/), an open-source An
 - 📱 I work on AOSP frameworks, system services, BSP bring-up and OTA updates.
 - 💼 Open to Android platform and AOSP roles, remote or on-site, and open to relocating.
 - 💬 Feel free to ask me anything about **AOSP**!
-- 📫 You can reach me at `mohancmofficial@gmail.com`
+- 📫 You can reach me at `mohanmanjappa@gmail.com`
 - 😄 My preferred pronouns are he/him.
 
 <br>
