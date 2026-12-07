@@ -1,24 +1,23 @@
-<h2 align="center"> Hello,<a href="https://www.mohancm.dev/"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="5%"></a> I'm Mohan.</h2>
-<h3 align="center"> I'm a self-taught passionate Android developer from India 🇮🇳 </h3>
+<h2 align="center"> Hello,<a href="https://mohancm.dev/"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="5%"></a> I'm Mohan.</h2>
+<h3 align="center"> Android Platform & Open-Source Engineer (AOSP) from India 🇮🇳 </h3>
 <p align="center">
-  :small_blue_diamond: <a href="https://www.mohancm.dev">:globe_with_meridians: website </a> :small_blue_diamond:
+  :small_blue_diamond: <a href="https://mohancm.dev">:globe_with_meridians: website </a> :small_blue_diamond: <a href="https://www.droidontime.com/">:iphone: dotOS </a> :small_blue_diamond:
 </p>
 
 -------
-As a Software Engineer at Volvo Group, I am driven by a passion for exploring the latest technologies and leveraging them to address real-world challenges. My primary interests include:
-- Android OS development
-- Android applications
-- Overall Android stack
+I'm an Android platform engineer with 6+ years of professional AOSP experience and 10 years in open-source Android. I work across the stack, from BSP and kernel bring-up to frameworks, system services, OTA and release engineering, in C/C++, Java, Kotlin and Python.
 
-I am dedicated to creating products that enhance people's lives and improve their experiences. If you would like to collaborate or discuss potential projects, please feel free to reach out to me. I am always eager to connect with like-minded professionals and learn from their experiences.
+Most recently I was Lead Android Engineer at [Daylight Computer](https://daylightcomputer.com/), where I led a small team owning Sol:OS, the complete Android OS shipped on 13,500+ devices. Before that I built Android platforms for privacy-focused smartphones (Punkt MC02 and MC03), for Volvo Construction Equipment machines at Volvo Group in Sweden, for electric vehicles at Euler Motors, and for enterprise devices at Esper.
+
+I also founded and lead [dotOS](https://www.droidontime.com/), an open-source Android OS on 100+ devices with 730K+ installs.
 
 <br>
 
-- 🔭 I am currently working on an exciting project. :wink:
-- 🌱 I am currently expanding my knowledge of [Jetpack Compose](https://developer.android.com/jetpack/compose).
-- 👯 I am open to collaborating on potential projects.
+- 🔭 Founder and lead of [dotOS](https://github.com/DotOS), an AOSP-based open-source Android OS.
+- 📱 I work on AOSP frameworks, system services, BSP bring-up and OTA updates.
+- 💼 Open to Android platform and AOSP roles, remote or on-site, and open to relocating.
 - 💬 Feel free to ask me anything about **AOSP**!
-- 📫 You can reach me at @`mohanmanjappa@gmail.com`
+- 📫 You can reach me at `mohancmofficial@gmail.com`
 - 😄 My preferred pronouns are he/him.
 
 <br>
@@ -44,7 +43,7 @@ I am dedicated to creating products that enhance people's lives and improve thei
 | ------------- | ------------- |
 
 
-[website]: https://www.mohancm.dev
+[website]: https://mohancm.dev
 [Twitter]: https://twitter.com/ImMohanCm
 [Instagram]: https://instagram.com/MohanCmOfficial
 [linkedin]: https://linkedin.com/in/MohanCm
