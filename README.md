@@ -25,10 +25,10 @@ I also founded and lead [dotOS](https://www.droidontime.com/), an open-source An
 <h3 align="center">
 🔗 &nbsp;<b>Connect with me</b>
 
-[<img align="center" alt="mohancm.dev | Web" width="22px" src="https://cdn.simpleicons.org/googlechrome/#4285F4" />][website]
-[<img align="center" alt="ImMohanCm | X" width="22px" src="https://cdn.simpleicons.org/X/#5ED9C7" />][Twitter]
-[<img align="center" alt="MohanCm | LinkedIn" width="22px" src="https://cdn.simpleicons.org/linkedin/#0A66C2" />][linkedin]
-[<img align="center" alt="MohanCmOfficial | Instagram" width="22px" src="https://cdn.simpleicons.org/Instagram/#E4405F" />][Instagram]
+[<img align="center" alt="mohancm.dev | Web" width="22px" src="https://cdn.simpleicons.org/googlechrome/4285F4" />][website]
+[<img align="center" alt="ImMohanCm | X" width="22px" src="https://cdn.simpleicons.org/x/5ED9C7" />][Twitter]
+[<img align="center" alt="MohanCm | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" />][linkedin]
+[<img align="center" alt="MohanCmOfficial | Instagram" width="22px" src="https://cdn.simpleicons.org/instagram/E4405F" />][Instagram]
 
 </h3>
 
@@ -39,7 +39,11 @@ I also founded and lead [dotOS](https://www.droidontime.com/), an open-source An
 
 <br>
 
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=mohancm&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Mohan's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohancm&layout=compact&theme=buefy&hide_border=true" /></a> |
+<p align="center">
+  <img src="./profile-summary-card-output/github/0-profile-details.svg" alt="Mohan's GitHub profile details" />
+</p>
+
+| <img align="center" src="./profile-summary-card-output/github/3-stats.svg" alt="Mohan's GitHub stats" /> | <img align="center" src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Mohan's top languages by commits" /> |
 | ------------- | ------------- |
 
 
